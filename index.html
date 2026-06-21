@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Visual Storyteller and Video Editor portfolio. Specializing in high-end narrative commercial content, color grading, motion graphics, and invisible editing.">
+    <title>Jhesture Studio | Premium Video Editor & Visual Storyteller</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+    <!-- Custom Cursor (Desktop only) -->
+    <div class="custom-cursor-dot" id="cursorDot"></div>
+    <div class="custom-cursor-outline" id="cursorOutline"></div>
+
+    <!-- Navigation Header -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="headerLogo">
+                jhesture<span>.studio</span>
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#works" class="nav-link active">Works</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-actions">
+                <a href="#contact" class="cta-button">Hire Me</a>
+                <!-- Mobile Navigation Toggle -->
+                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle Navigation Menu">
+                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="3" y1="12" x2="21" y2="12" id="line1"></line>
+                        <line x1="3" y1="6" x2="21" y2="6" id="line2"></line>
+                        <line x1="3" y1="18" x2="21" y2="18" id="line3"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-container">
+                <!-- Left: Portrait Photo Container -->
+                <div class="hero-image-wrapper">
+                    <div class="hero-image-border"></div>
+                    <img src="assets/hero_portrait.jpg" alt="Black and White portrait of Lead Editor Jhesture" class="hero-image">
+                    <!-- Subtle floating badge -->
+                    <div class="floating-badge">
+                        <span class="pulse-dot"></span> Available for Projects
+                    </div>
+                </div>
+
+                <!-- Right: Content -->
+                <div class="hero-content">
+                    <span class="hero-subtitle">PREMIUM VIDEO EDITING & MOTION DESIGN</span>
+                    <h1 class="hero-title">
+                        Visual Storyteller & <br>
+                        <span>Creative Editor.</span>
+                    </h1>
+                    <p class="hero-desc">
+                        Lead Editor and Visual Architect specializing in high-end commercial, cinematic, and digital content. 
+                        I bridge the gap between raw footage and precision motion design, crafting seamless visual flow, 
+                        dynamic pacing, and immersive soundscapes that capture human attention and tell unforgettable stories.
+                    </p>
+                    
+                    <!-- Stats Section -->
+                    <div class="hero-stats">
+                        <div class="stat-card">
+                            <div class="stat-value">
+                                <span class="stat-number" data-target="120">0</span><span class="stat-plus">+</span>
+                            </div>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">
+                                <span class="stat-number" data-target="15">0</span><span class="stat-plus">M+</span>
+                            </div>
+                            <span class="stat-label">Total Views</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-value">
+                                <span class="stat-number" data-target="6">0</span><span class="stat-plus"> Days</span>
+                            </div>
+                            <span class="stat-label">Avg Turnaround</span>
+                        </div>
+                    </div>
+
+                    <div class="hero-cta-group">
+                        <a href="#works" class="primary-btn">Explore My Works</a>
+                        <a href="#about" class="secondary-btn">My Philosophy</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Works Section -->
+        <section class="works-section" id="works">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2 class="section-title">Cinematic Collection</h2>
+                    <p class="section-subtitle">Hover to preview • Click to watch</p>
+                </div>
+
+                <!-- Category Filters -->
+                <div class="filter-container">
+                    <button class="filter-btn active" data-filter="all">All Works</button>
+                    <button class="filter-btn" data-filter="cinematic">Cinematic</button>
+                    <button class="filter-btn" data-filter="corporate">Corporate</button>
+                    <button class="filter-btn" data-filter="vfx">VFX & Motion</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <article class="project-card" data-category="vfx" data-video="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062436/file_38_rozrhy.mp4" data-title="Smart Money Breakdown" data-desc="Advanced talking-head educational video for the finance niche, featuring custom charts, zoom-ins, dynamic tracking subtitles, and precision pacing." data-tools="Premiere Pro, After Effects, DaVinci Resolve" data-client="Wealth Academy">
+                        <video class="card-hover-video" loop muted playsinline autoplay preload="metadata">
+                            <source src="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062436/file_38_rozrhy.mp4" type="video/mp4">
+                        </video>
+                        <div class="card-content">
+                            <div class="card-play-indicator">
+                                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-tag">VFX & Motion</span>
+                                <h3 class="card-title">Smart Money Breakdown</h3>
+                                <p class="card-desc">Talking-head visual patterns & metric graphics.</p>
+                            </div>
+                            <span class="card-meta">Client: Wealth Academy • Tools: Ae, Pr, Dr</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card" data-category="corporate" data-video="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062443/Revolut_Commercial_rp6zta.mp4" data-title="Revolut Brand Film" data-desc="A slick and fast-paced commercial edit for Revolut, integrating modern UI mockups, split-screen transitions, and sharp color grading." data-tools="Premiere Pro, After Effects" data-client="Revolut (Spec Campaign)">
+                        <video class="card-hover-video" loop muted playsinline autoplay preload="metadata">
+                            <source src="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062443/Revolut_Commercial_rp6zta.mp4" type="video/mp4">
+                        </video>
+                        <div class="card-content">
+                            <div class="card-play-indicator">
+                                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-tag">Corporate</span>
+                                <h3 class="card-title">Revolut Brand Film</h3>
+                                <p class="card-desc">Premium commercial pacing and fintech UI integration.</p>
+                            </div>
+                            <span class="card-meta">Client: Spec Campaign • Tools: Pr, Ae</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card" data-category="corporate" data-video="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062437/Ad_Library_kk8y1p.mp4" data-title="Meta Ad Library Showcase" data-desc="High-conversion visual ads and hooks designed for social media campaigns, focusing on strong pacing, kinetic subtitles, and visual hooks." data-tools="Premiere Pro, After Effects" data-client="E-commerce Partner">
+                        <video class="card-hover-video" loop muted playsinline autoplay preload="metadata">
+                            <source src="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062437/Ad_Library_kk8y1p.mp4" type="video/mp4">
+                        </video>
+                        <div class="card-content">
+                            <div class="card-play-indicator">
+                                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-tag">Corporate</span>
+                                <h3 class="card-title">Ad Library Showcase</h3>
+                                <p class="card-desc">High-retention social and e-commerce ads.</p>
+                            </div>
+                            <span class="card-meta">Client: E-commerce Partner • Tools: Pr, Ae</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 4 -->
+                    <article class="project-card" data-category="vfx" data-video="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062449/Ai_text_intro_orl91i.mp4" data-title="AI Text Intro Graphics" data-desc="Sci-fi kinetic typography animation showcasing clean tracking, glitch textures, and glowing 3D vector graphics." data-tools="After Effects, Illustrator" data-client="Tech Startup">
+                        <video class="card-hover-video" loop muted playsinline autoplay preload="metadata">
+                            <source src="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062449/Ai_text_intro_orl91i.mp4" type="video/mp4">
+                        </video>
+                        <div class="card-content">
+                            <div class="card-play-indicator">
+                                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-tag">VFX & Motion</span>
+                                <h3 class="card-title">AI Text Intro Graphics</h3>
+                                <p class="card-desc">Kinetic typography and sci-fi glowing HUD elements.</p>
+                            </div>
+                            <span class="card-meta">Client: Tech Startup • Tools: Ae, Ai</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 5 -->
+                    <article class="project-card" data-category="cinematic" data-video="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062467/ins_1_qonkpd.mp4" data-title="Instagram Narrative Short" data-desc="Immersive vertical cinematography compiled into a cohesive narrative sequence, utilizing seamless whip pans and atmospheric sound design." data-tools="DaVinci Resolve, Premiere Pro" data-client="Social Influencer">
+                        <video class="card-hover-video" loop muted playsinline autoplay preload="metadata">
+                            <source src="https://res.cloudinary.com/durvm2hdf/video/upload/v1782062467/ins_1_qonkpd.mp4" type="video/mp4">
+                        </video>
+                        <div class="card-content">
+                            <div class="card-play-indicator">
+                                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-tag">Cinematic</span>
+                                <h3 class="card-title">Instagram Narrative Short</h3>
+                                <p class="card-desc">Modern vertical pacing and soundscapes.</p>
+                            </div>
+                            <span class="card-meta">Client: Social Influencer • Tools: Dr, Pr</span>
+                        </div>
+                    </article>
+
+                    <!-- Project 6 -->
+                    <article class="project-card" data-category="cinematic" data-video="https://res.cloudinary.com/durvm2hdf/video/upload/v1765177350/Videos/recreation_N1.mp4" data-title="Blockbuster Scene Study" data-desc="A precise frame-by-frame color-matching and pacing recreation of high-budget action cinema." data-tools="DaVinci Resolve, Premiere Pro" data-client="Cinema Academy">
+                        <video class="card-hover-video" loop muted playsinline autoplay preload="metadata">
+                            <source src="https://res.cloudinary.com/durvm2hdf/video/upload/v1765177350/Videos/recreation_N1.mp4" type="video/mp4">
+                        </video>
+                        <div class="card-content">
+                            <div class="card-play-indicator">
+                                <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="currentColor">
+                                    <polygon points="6 3 20 12 6 21 6 3"></polygon>
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="card-tag">Cinematic</span>
+                                <h3 class="card-title">Blockbuster Scene Study</h3>
+                                <p class="card-desc">Advanced frame matching and pacing replication.</p>
+                            </div>
+                            <span class="card-meta">Client: Cinema Academy • Tools: Dr, Pr</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <div class="section-container">
+                <div class="about-grid">
+                    <!-- Left: Philosophy Column -->
+                    <div class="about-philosophy">
+                        <span class="section-pretitle">MY PHILOSOPHY</span>
+                        <h2 class="about-title">The Art of <br><em>Seamless Pacing</em></h2>
+                        <div class="about-text">
+                            <p>
+                                Every frame is a decision. Pacing, rhythm, and visual pattern interrupts are not just technical choices—they are the language of human attention. My philosophy is to make edits that feel organic and seamless, where every transition, subtitle animation, and sound cue serves the core narrative structure.
+                            </p>
+                            <p>
+                                Whether I'm cutting a fast-paced 15-second commercial, a high-conversion social ad campaign, or a 15-minute long-form documentary, the objective is the same: to visualize value, build trust, and keep the viewer locked from the first second to the last.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Software Suite/Tools Column -->
+                    <div class="about-skills">
+                        <span class="section-pretitle">THE STUDIO SETUP</span>
+                        <h3 class="skills-title">Production Stack</h3>
+                        <p class="skills-desc">Professional tools used daily to craft premium content.</p>
+                        
+                        <div class="skills-grid">
+                            <div class="skill-item">
+                                <div class="skill-icon pr">Pr</div>
+                                <span class="skill-name">Premiere Pro</span>
+                                <span class="skill-level">Mastery</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon ae">Ae</div>
+                                <span class="skill-name">After Effects</span>
+                                <span class="skill-level">Motion Design</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon dr">Dr</div>
+                                <span class="skill-name">DaVinci Resolve</span>
+                                <span class="skill-level">Color Grading</span>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-icon bl">Bl</div>
+                                <span class="skill-name">Blender 3D</span>
+                                <span class="skill-level">VFX / 3D Layout</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section class="services-section" id="services">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-pretitle">HOW I HELP</span>
+                    <h2 class="section-title">Creative Services</h2>
+                </div>
+
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                                <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Narrative Editing</h3>
+                        <p class="service-desc">Creating cohesive, highly engaging stories from raw footage. Precision cutting, visual pacing, scene structuring, and building compelling dramatic arcs.</p>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="10"></circle>
+                                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                <path d="M2 12h20"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Color Grading</h3>
+                        <p class="service-desc">Color correction and stylistic color matching in DaVinci Resolve. Setting the visual mood, matching camera profiles, and delivering HDR grades.</p>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Motion Design</h3>
+                        <p class="service-desc">Kinetic typography, custom tracker overlays, clean lower thirds, and visual effects (VFX) to seamlessly bridge live action with graphics assets.</p>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"></path>
+                                <line x1="12" y1="19" x2="12" y2="23"></line>
+                                <line x1="8" y1="23" x2="16" y2="23"></line>
+                            </svg>
+                        </div>
+                        <h3 class="service-title">Sound Design</h3>
+                        <p class="service-desc">Speech cleanup, background sound mixing, sound effects placement (Foley), and dynamic audio ducking to build a premium acoustic space.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <div class="section-container">
+                <div class="contact-grid">
+                    <!-- Left: Details & Channels -->
+                    <div class="contact-info">
+                        <span class="section-pretitle">GET IN TOUCH</span>
+                        <h2 class="contact-title">Let's build <br>something epic.</h2>
+                        <p class="contact-desc">
+                            Have an upcoming project, brand video, or VFX shoot? Let's talk about how we can collaborate.
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Direct Mail</span>
+                                <a href="mailto:hello@jhesture.studio" class="detail-link">hello@jhesture.studio</a>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Office Base</span>
+                                <span class="detail-value">Mumbai, India (Available Worldwide)</span>
+                            </div>
+                        </div>
+
+                        <!-- Social Handles -->
+                        <div class="social-links">
+                            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" aria-label="YouTube Channel">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                                    <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                                </svg>
+                            </a>
+                            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                                </svg>
+                            </a>
+                            <a href="https://vimeo.com" target="_blank" rel="noopener noreferrer" aria-label="Vimeo Portfolio">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M23 12a11.02 11.02 0 0 1-5.5 9.5L12 23l-5.5-1.5A11.02 11.02 0 0 1 1 12C1 5.92 5.92 1 12 1s11 4.92 11 11z"></path>
+                                    <path d="M8 8.5c1 1.5 1.5 3 2.5 3s1-.5 1.5-1.5c.3-.8.6-2 1.5-2 .7 0 .8.5 1.2 1.5.3.8 0 1.8-.5 2-.4.1-.7-.1-.9-.5-.3-.5-.7-.3-.8 0-.2.6.2 1.8.8 2.2.8.5 2.1 0 2.5-1.2.6-1.8 0-5.5-3-5.5-2.5 0-3.3 2.5-3.8 5-.4 2-1 2.5-1.5 2.5S7 13.5 6.5 11C6 8.5 5.5 6 4 6"></path>
+                                </svg>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+                                <svg viewBox="0 0 24 24" width="22" height="22" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right: Minimalist Form -->
+                    <div class="contact-form-container">
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" required placeholder=" " autocomplete="name">
+                                <label for="name">Your Name</label>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" required placeholder=" " autocomplete="email">
+                                <label for="email">Email Address</label>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" rows="5" required placeholder=" "></textarea>
+                                <label for="message">Project Details</label>
+                            </div>
+                            <button type="submit" class="submit-btn" id="submitBtn">
+                                <span>Send Message</span>
+                                <svg class="btn-arrow" viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <div class="form-feedback" id="formFeedback"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="footer-container">
+            <p class="footer-copy">&copy; 2026 Jhesture Studio. All Rights Reserved.</p>
+            <p class="footer-designed">Aesthetic, Accessible, Precision Edits.</p>
+        </div>
+    </footer>
+
+    <!-- Video Modal Overlay -->
+    <div class="video-modal-overlay" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <!-- Close button outside or top corner -->
+        <button class="modal-close-btn" id="modalClose" aria-label="Close Video Modal">
+            <svg viewBox="0 0 24 24" width="32" height="32" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+            <span class="close-txt-label">Back</span>
+        </button>
+
+        <div class="modal-content-container">
+            <!-- Left: Video Player Box -->
+            <div class="modal-player-box">
+                <video id="modalVideo" controls autoplay playsinline class="modal-native-player">
+                    <source src="" type="video/mp4">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+            
+            <!-- Right: Info Panel -->
+            <div class="modal-info-panel">
+                <span class="modal-tag" id="modalTag">Category</span>
+                <h2 class="modal-title" id="modalTitle">Project Title</h2>
+                
+                <div class="modal-metadata-row">
+                    <div class="meta-item">
+                        <span class="meta-label">Client</span>
+                        <span class="meta-value" id="modalClient">Client Name</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Tools</span>
+                        <span class="meta-value" id="modalTools">Premiere, DaVinci</span>
+                    </div>
+                </div>
+
+                <div class="modal-desc-container">
+                    <h3>Project Details</h3>
+                    <p id="modalDesc">Detailed description goes here.</p>
+                </div>
+
+                <a href="#contact" class="modal-action-btn" id="modalHireBtn">Discuss a Similar Project</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+</html>
